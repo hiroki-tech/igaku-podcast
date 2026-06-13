@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>Medical Trivia Lab</title>
+    <description>Surprising medical studies, broken down in a few minutes.</description>
+    <language>en</language>
+    <itunes:author>Medical Trivia Lab</itunes:author>
+    <itunes:image href="https://hiroki-tech.github.io/igaku-podcast/cover-en.png"/>
+    <itunes:category text="Science"/>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>#01 Move your body</title>
+      <description>・Each point on the sit-rise test meant 21% lower risk of death（Brito et al, Eur J Prev Cardiol 2012 / https://doi.org/10.1177/2047487312471759）
+・People who cycled to work had 41% lower all-cause death risk（Celis-Morales et al, BMJ 2017 / https://doi.org/10.1136/bmj.j1456）
+・Each 5 kg weaker grip was tied to up to 20% higher all-cause death（Celis-Morales et al, BMJ 2018 / https://doi.org/10.1136/bmj.k1651）
+・Weekend-only exercise was tied to 30% lower all-cause death（O'Donovan et al, JAMA Intern Med 2017 / https://doi.org/10.1001/jamainternmed.2016.8014）
+・4.5 min/day of vigorous activity tied to 20% lower total-cancer risk（Stamatakis et al, JAMA Oncol 2023 / https://doi.org/10.1001/jamaoncol.2023.1830）
+・A gut microbe that surges after a marathon made mice run 13% longer（Scheiman et al, Nat Med 2019 / https://doi.org/10.1038/s41591-019-0485-4）</description>
+      <itunes:summary>・Each point on the sit-rise test meant 21% lower risk of death（Brito et al, Eur J Prev Cardiol 2012 / https://doi.org/10.1177/2047487312471759）
+・People who cycled to work had 41% lower all-cause death risk（Celis-Morales et al, BMJ 2017 / https://doi.org/10.1136/bmj.j1456）
+・Each 5 kg weaker grip was tied to up to 20% higher all-cause death（Celis-Morales et al, BMJ 2018 / https://doi.org/10.1136/bmj.k1651）
+・Weekend-only exercise was tied to 30% lower all-cause death（O'Donovan et al, JAMA Intern Med 2017 / https://doi.org/10.1001/jamainternmed.2016.8014）
+・4.5 min/day of vigorous activity tied to 20% lower total-cancer risk（Stamatakis et al, JAMA Oncol 2023 / https://doi.org/10.1001/jamaoncol.2023.1830）
+・A gut microbe that surges after a marathon made mice run 13% longer（Scheiman et al, Nat Med 2019 / https://doi.org/10.1038/s41591-019-0485-4）</itunes:summary>
+      <itunes:duration>338</itunes:duration>
+      <enclosure url="https://hiroki-tech.github.io/igaku-podcast/en/01-move.mp3" type="audio/mpeg" length="3963509"/>
+      <guid isPermaLink="false">en-move</guid>
+    </item>
+    <item>
+      <title>#02 Love, connection &amp; health</title>
+      <description>・Dog owners had a 24% lower risk of death（Kramer et al, Circ Cardiovasc Qual Outcomes 2019 / https://doi.org/10.1161/CIRCOUTCOMES.119.005554）
+・People who ever owned a cat had 37% lower heart-attack-death risk（Qureshi et al, J Vasc Interv Neurol 2009）
+・Social isolation raised the risk of death by 32%（Wang et al, Nature Human Behaviour 2023 / https://doi.org/10.1038/s41562-023-01617-6）
+・Lifelong-single people had 42% higher dementia risk than married（Sommerlad et al, JNNP 2017 / https://doi.org/10.1136/jnnp-2017-316274）
+・Married cancer patients had about 20% lower cancer death（Aizer et al, JCO 2013 / https://doi.org/10.1200/JCO.2013.49.6489）
+・Married older adults had 12% lower mortality (meta-analysis of 250,000+)（Manzoli et al, Soc Sci Med 2006 / https://doi.org/10.1016/j.socscimed.2006.08.031）
+・Hugs explained 32% of social support's protection against colds（Cohen et al, Psychol Sci 2014 / https://doi.org/10.1177/0956797614559284）
+・Hostile couples healed wounds about 40% slower（Kiecolt-Glaser et al, Arch Gen Psychiatry 2005 / https://doi.org/10.1001/archpsyc.62.12.1377）</description>
+      <itunes:summary>・Dog owners had a 24% lower risk of death（Kramer et al, Circ Cardiovasc Qual Outcomes 2019 / https://doi.org/10.1161/CIRCOUTCOMES.119.005554）
+・People who ever owned a cat had 37% lower heart-attack-death risk（Qureshi et al, J Vasc Interv Neurol 2009）
+・Social isolation raised the risk of death by 32%（Wang et al, Nature Human Behaviour 2023 / https://doi.org/10.1038/s41562-023-01617-6）
+・Lifelong-single people had 42% higher dementia risk than married（Sommerlad et al, JNNP 2017 / https://doi.org/10.1136/jnnp-2017-316274）
+・Married cancer patients had about 20% lower cancer death（Aizer et al, JCO 2013 / https://doi.org/10.1200/JCO.2013.49.6489）
+・Married older adults had 12% lower mortality (meta-analysis of 250,000+)（Manzoli et al, Soc Sci Med 2006 / https://doi.org/10.1016/j.socscimed.2006.08.031）
+・Hugs explained 32% of social support's protection against colds（Cohen et al, Psychol Sci 2014 / https://doi.org/10.1177/0956797614559284）
+・Hostile couples healed wounds about 40% slower（Kiecolt-Glaser et al, Arch Gen Psychiatry 2005 / https://doi.org/10.1001/archpsyc.62.12.1377）</itunes:summary>
+      <itunes:duration>417</itunes:duration>
+      <enclosure url="https://hiroki-tech.github.io/igaku-podcast/en/02-connect.mp3" type="audio/mpeg" length="4799632"/>
+      <guid isPermaLink="false">en-connect</guid>
+    </item>
+    <item>
+      <title>#03 The science of sex</title>
+      <description>・After a heart attack, more frequent sex was linked to longer life（Brandis Kepler et al, Am J Med 2019 / https://doi.org/10.1016/j.amjmed.2019.06.019）
+・Men ejaculating 21+×/month had 22% lower prostate-cancer risk（Rider et al, Eur Urol 2016 / https://doi.org/10.1016/j.eururo.2016.03.027）
+・Men with frequent orgasms had ~50% lower all-cause mortality（Davey Smith et al, BMJ 1997 / https://doi.org/10.1136/bmj.315.7123.1641）
+・Sexually active older adults scored better on cognition (6,833 people)（Wright &amp; Jenks, Age Ageing 2016 / https://doi.org/10.1093/ageing/afv197）
+・Men with gum disease had about 2.85× higher odds of ED（Zhou et al, J Sex Med 2019 / https://doi.org/10.1016/j.jsxm.2018.11.007）
+・60% of migraineurs who tried sex during an attack reported improvement（Hambach et al, Cephalalgia 2013 / https://doi.org/10.1177/0333102413476374）
+・More than 10 oral-sex partners tied to 4.3× higher HPV throat-cancer odds（Drake et al, Cancer 2021 / https://doi.org/10.1002/cncr.33346）</description>
+      <itunes:summary>・After a heart attack, more frequent sex was linked to longer life（Brandis Kepler et al, Am J Med 2019 / https://doi.org/10.1016/j.amjmed.2019.06.019）
+・Men ejaculating 21+×/month had 22% lower prostate-cancer risk（Rider et al, Eur Urol 2016 / https://doi.org/10.1016/j.eururo.2016.03.027）
+・Men with frequent orgasms had ~50% lower all-cause mortality（Davey Smith et al, BMJ 1997 / https://doi.org/10.1136/bmj.315.7123.1641）
+・Sexually active older adults scored better on cognition (6,833 people)（Wright &amp; Jenks, Age Ageing 2016 / https://doi.org/10.1093/ageing/afv197）
+・Men with gum disease had about 2.85× higher odds of ED（Zhou et al, J Sex Med 2019 / https://doi.org/10.1016/j.jsxm.2018.11.007）
+・60% of migraineurs who tried sex during an attack reported improvement（Hambach et al, Cephalalgia 2013 / https://doi.org/10.1177/0333102413476374）
+・More than 10 oral-sex partners tied to 4.3× higher HPV throat-cancer odds（Drake et al, Cancer 2021 / https://doi.org/10.1002/cncr.33346）</itunes:summary>
+      <itunes:duration>401</itunes:duration>
+      <enclosure url="https://hiroki-tech.github.io/igaku-podcast/en/03-sex.mp3" type="audio/mpeg" length="4677461"/>
+      <guid isPermaLink="false">en-sex</guid>
+    </item>
+    <item>
+      <title>#04 The science of farts</title>
+      <description>・How many times a day does a normal person fart? A study that counted 25 healthy people（Furne &amp; Levitt, Dig Dis Sci 1996 / https://doi.org/10.1007/BF02087912）
+・Median daily flatus was 705 mL (24-hour study of 10 healthy people)（Tomlin et al, Gut 1991 / https://doi.org/10.1136/gut.32.6.665）
+・Hydrogen sulfide is the main cause of fart odor, and charcoal absorbed over 90% (study of 16 people)（Suarez et al, Gut 1998 / https://doi.org/10.1136/gut.43.1.100）
+・Too much fiber meant more farting (study of 26 healthy adults)（Bonnema et al, J Am Diet Assoc 2010 / https://doi.org/10.1016/j.jada.2010.03.025）
+・People making more gut methane had a higher BMI (study of 58 obese adults)（Basseri et al, Gastroenterol Hepatol 2012）</description>
+      <itunes:summary>・How many times a day does a normal person fart? A study that counted 25 healthy people（Furne &amp; Levitt, Dig Dis Sci 1996 / https://doi.org/10.1007/BF02087912）
+・Median daily flatus was 705 mL (24-hour study of 10 healthy people)（Tomlin et al, Gut 1991 / https://doi.org/10.1136/gut.32.6.665）
+・Hydrogen sulfide is the main cause of fart odor, and charcoal absorbed over 90% (study of 16 people)（Suarez et al, Gut 1998 / https://doi.org/10.1136/gut.43.1.100）
+・Too much fiber meant more farting (study of 26 healthy adults)（Bonnema et al, J Am Diet Assoc 2010 / https://doi.org/10.1016/j.jada.2010.03.025）
+・People making more gut methane had a higher BMI (study of 58 obese adults)（Basseri et al, Gastroenterol Hepatol 2012）</itunes:summary>
+      <itunes:duration>366</itunes:duration>
+      <enclosure url="https://hiroki-tech.github.io/igaku-podcast/en/04-farts.mp3" type="audio/mpeg" length="4323597"/>
+      <guid isPermaLink="false">en-farts</guid>
+    </item>
+    <item>
+      <title>#05 The science of burps</title>
+      <description>・22.4% of control candidates were excluded for being unable to burp (R-CPD score validation)（Lechien et al, Otolaryngol Head Neck Surg 2025 / https://doi.org/10.1002/ohn.70073）
+・Some kids physically can't burp — throat botox fully resolved it in 88% (25 children)（Wright et al, Laryngoscope 2026 / https://doi.org/10.1002/lary.70509）
+・Most belches were 'supragastric' — the diaphragm sucks air in (study of 10 severe belchers)（Kessing et al, Neurogastroenterol Motil 2012 / https://doi.org/10.1111/nmo.12024）
+・Does belching differ by culture? Japanese vs British reflux patients（Sawada et al, J Gastroenterol 2020 / https://doi.org/10.1007/s00535-020-01720-9）</description>
+      <itunes:summary>・22.4% of control candidates were excluded for being unable to burp (R-CPD score validation)（Lechien et al, Otolaryngol Head Neck Surg 2025 / https://doi.org/10.1002/ohn.70073）
+・Some kids physically can't burp — throat botox fully resolved it in 88% (25 children)（Wright et al, Laryngoscope 2026 / https://doi.org/10.1002/lary.70509）
+・Most belches were 'supragastric' — the diaphragm sucks air in (study of 10 severe belchers)（Kessing et al, Neurogastroenterol Motil 2012 / https://doi.org/10.1111/nmo.12024）
+・Does belching differ by culture? Japanese vs British reflux patients（Sawada et al, J Gastroenterol 2020 / https://doi.org/10.1007/s00535-020-01720-9）</itunes:summary>
+      <itunes:duration>297</itunes:duration>
+      <enclosure url="https://hiroki-tech.github.io/igaku-podcast/en/05-burps.mp3" type="audio/mpeg" length="3522993"/>
+      <guid isPermaLink="false">en-burps</guid>
+    </item>
+    <item>
+      <title>#06 Body odor &amp; your microbes</title>
+      <description>・Armpit bacteria differed by sex (microbiome study of 53 healthy adults)（Callewaert et al, PLoS One 2013 / https://doi.org/10.1371/journal.pone.0070538）
+・Bad breath is sulfur gas — about 90% of mouth-air sulfur (classic 1977 review)（Tonzetich, J Periodontol 1977 / https://doi.org/10.1902/jop.1977.48.1.13）
+・Lotion after showering greatly cut the bacteria shed from skin (study of 20)（Hall et al, J Hyg (Lond) 1986 / https://doi.org/10.1017/s0022172400065384）
+・People with fingernails over 2 mm carried ~2x more staph (study of 465 workers)（Fagernes &amp; Lingaas, J Adv Nurs 2010 / https://doi.org/10.1111/j.1365-2648.2010.05462.x）
+・Men's beards carried more germs than dog fur (18 men vs 30 dogs)（Gutzeit et al, Eur Radiol 2019 / https://doi.org/10.1007/s00330-018-5648-z）
+・Do bearded surgeons spread more germs? It was the mask, not the beard (10 vs 10 study)（Parry et al, Orthopedics 2016 / https://doi.org/10.3928/01477447-20160301-01）
+・Only about 10% can smell the asparagus-pee odor at high dilution (307 subjects)（Lison et al, BMJ 1980 / https://doi.org/10.1136/bmj.281.6256.1676）</description>
+      <itunes:summary>・Armpit bacteria differed by sex (microbiome study of 53 healthy adults)（Callewaert et al, PLoS One 2013 / https://doi.org/10.1371/journal.pone.0070538）
+・Bad breath is sulfur gas — about 90% of mouth-air sulfur (classic 1977 review)（Tonzetich, J Periodontol 1977 / https://doi.org/10.1902/jop.1977.48.1.13）
+・Lotion after showering greatly cut the bacteria shed from skin (study of 20)（Hall et al, J Hyg (Lond) 1986 / https://doi.org/10.1017/s0022172400065384）
+・People with fingernails over 2 mm carried ~2x more staph (study of 465 workers)（Fagernes &amp; Lingaas, J Adv Nurs 2010 / https://doi.org/10.1111/j.1365-2648.2010.05462.x）
+・Men's beards carried more germs than dog fur (18 men vs 30 dogs)（Gutzeit et al, Eur Radiol 2019 / https://doi.org/10.1007/s00330-018-5648-z）
+・Do bearded surgeons spread more germs? It was the mask, not the beard (10 vs 10 study)（Parry et al, Orthopedics 2016 / https://doi.org/10.3928/01477447-20160301-01）
+・Only about 10% can smell the asparagus-pee odor at high dilution (307 subjects)（Lison et al, BMJ 1980 / https://doi.org/10.1136/bmj.281.6256.1676）</itunes:summary>
+      <itunes:duration>496</itunes:duration>
+      <enclosure url="https://hiroki-tech.github.io/igaku-podcast/en/06-odor.mp3" type="audio/mpeg" length="5860038"/>
+      <guid isPermaLink="false">en-odor</guid>
+    </item>
+    <item>
+      <title>#07 The science of hair</title>
+      <description>・Baldness and heart disease: the result flips depending on where（Yamada et al, BMJ Open 2013 / https://doi.org/10.1136/bmjopen-2012-002537）
+・People with more nasal hair had less asthma (study of 233 with rhinitis)（Ozturk et al, Int Arch Allergy Immunol 2011 / https://doi.org/10.1159/000321912）
+・Bearded (furred) skin absorbed more punch energy (drop test, 60 sheep-skin samples)（Beseris et al, Integr Org Biol 2020 / https://doi.org/10.1093/iob/obaa005）
+・Eyelashes ~1/3 of eye width cut dryness and dust by about 50% (22 mammal species)（Amador et al, J R Soc Interface 2015 / https://doi.org/10.1098/rsif.2014.1294）
+・People with premature grey hair had higher metabolic risk (study of 1,929 young adults)（Paik et al, Acta Derm Venereol 2018 / https://doi.org/10.2340/00015555-2974）
+・Women who groomed pubic hair had more gonorrhea and chlamydia (meta-analysis of 73,091)（Eltobgy et al, BMC Womens Health 2024 / https://doi.org/10.1186/s12905-024-02951-1）
+・Pubic-hair grooming caused an estimated 11,704 ER visits (US, 2002–2010)（Glass et al, Urology 2012 / https://doi.org/10.1016/j.urology.2012.08.025）</description>
+      <itunes:summary>・Baldness and heart disease: the result flips depending on where（Yamada et al, BMJ Open 2013 / https://doi.org/10.1136/bmjopen-2012-002537）
+・People with more nasal hair had less asthma (study of 233 with rhinitis)（Ozturk et al, Int Arch Allergy Immunol 2011 / https://doi.org/10.1159/000321912）
+・Bearded (furred) skin absorbed more punch energy (drop test, 60 sheep-skin samples)（Beseris et al, Integr Org Biol 2020 / https://doi.org/10.1093/iob/obaa005）
+・Eyelashes ~1/3 of eye width cut dryness and dust by about 50% (22 mammal species)（Amador et al, J R Soc Interface 2015 / https://doi.org/10.1098/rsif.2014.1294）
+・People with premature grey hair had higher metabolic risk (study of 1,929 young adults)（Paik et al, Acta Derm Venereol 2018 / https://doi.org/10.2340/00015555-2974）
+・Women who groomed pubic hair had more gonorrhea and chlamydia (meta-analysis of 73,091)（Eltobgy et al, BMC Womens Health 2024 / https://doi.org/10.1186/s12905-024-02951-1）
+・Pubic-hair grooming caused an estimated 11,704 ER visits (US, 2002–2010)（Glass et al, Urology 2012 / https://doi.org/10.1016/j.urology.2012.08.025）</itunes:summary>
+      <itunes:duration>488</itunes:duration>
+      <enclosure url="https://hiroki-tech.github.io/igaku-podcast/en/07-hair.mp3" type="audio/mpeg" length="5802776"/>
+      <guid isPermaLink="false">en-hair</guid>
+    </item>
+    <item>
+      <title>#08 How you eat &amp; drink</title>
+      <description>・Women drinking 3+ glasses of milk a day had ~2× the risk of death（Michaëlsson et al, BMJ 2014 / https://doi.org/10.1136/bmj.g6015）
+・People eating 7g+ olive oil a day had 28% lower dementia death（Tessier et al, JAMA Netw Open 2024 / https://doi.org/10.1001/jamanetworkopen.2024.10021）
+・Fast eaters had ~26% higher odds of new-onset diabetes (197,825 Japanese adults)（Kudo et al, Sci Rep 2019 / https://doi.org/10.1038/s41598-019-44477-9）
+・Adults with higher blood sodium (over 142) had 39% more chronic disease（Dmitrieva et al, EBioMedicine 2023 / https://doi.org/10.1016/j.ebiom.2022.104404）
+・The healthiest amount of alcohol turned out to be zero（GBD 2016 Alcohol, Lancet 2018 / https://doi.org/10.1016/S0140-6736(18)31310-2）
+・Spicy-food lovers had a 12% lower risk of death（Ofori-Asenso et al, Angiology 2021 / https://doi.org/10.1177/0003319721995666）
+・Black coffee was tied to a 14% lower risk of death（Zhou et al, J Nutr 2025 / https://doi.org/10.1016/j.tjnut.2025.05.004）</description>
+      <itunes:summary>・Women drinking 3+ glasses of milk a day had ~2× the risk of death（Michaëlsson et al, BMJ 2014 / https://doi.org/10.1136/bmj.g6015）
+・People eating 7g+ olive oil a day had 28% lower dementia death（Tessier et al, JAMA Netw Open 2024 / https://doi.org/10.1001/jamanetworkopen.2024.10021）
+・Fast eaters had ~26% higher odds of new-onset diabetes (197,825 Japanese adults)（Kudo et al, Sci Rep 2019 / https://doi.org/10.1038/s41598-019-44477-9）
+・Adults with higher blood sodium (over 142) had 39% more chronic disease（Dmitrieva et al, EBioMedicine 2023 / https://doi.org/10.1016/j.ebiom.2022.104404）
+・The healthiest amount of alcohol turned out to be zero（GBD 2016 Alcohol, Lancet 2018 / https://doi.org/10.1016/S0140-6736(18)31310-2）
+・Spicy-food lovers had a 12% lower risk of death（Ofori-Asenso et al, Angiology 2021 / https://doi.org/10.1177/0003319721995666）
+・Black coffee was tied to a 14% lower risk of death（Zhou et al, J Nutr 2025 / https://doi.org/10.1016/j.tjnut.2025.05.004）</itunes:summary>
+      <itunes:duration>383</itunes:duration>
+      <enclosure url="https://hiroki-tech.github.io/igaku-podcast/en/08-diet.mp3" type="audio/mpeg" length="4504348"/>
+      <guid isPermaLink="false">en-diet</guid>
+    </item>
+    <item>
+      <title>#09 Sleep &amp; nature</title>
+      <description>・Five healthy sleep habits cut heart-disease risk by 35%（Fan et al, Eur Heart J 2020 / https://doi.org/10.1093/eurheartj/ehz849）
+・Sleep regularity beat duration: most regular sleepers had up to 48% lower death（Windred et al, Sleep 2024 / https://doi.org/10.1093/sleep/zsad253）
+・People with the brightest nights had 53% higher type 2 diabetes risk（Windred et al, Lancet Reg Health Eur 2024 / https://doi.org/10.1016/j.lanepe.2024.100943）
+・People who bathe almost daily had 28% lower cardiovascular-disease risk（Ukai et al, Heart 2020 / https://doi.org/10.1136/heartjnl-2019-315752）
+・Men who sauna 4–7×/week had 63% lower sudden-cardiac-death risk（Laukkanen et al, JAMA Intern Med 2015 / https://doi.org/10.1001/jamainternmed.2014.8187）
+・A 3-day forest trip raised cancer-killing NK-cell activity by ~50%（Li et al, Int J Immunopathol Pharmacol 2007 / https://doi.org/10.1177/03946320070200S202）</description>
+      <itunes:summary>・Five healthy sleep habits cut heart-disease risk by 35%（Fan et al, Eur Heart J 2020 / https://doi.org/10.1093/eurheartj/ehz849）
+・Sleep regularity beat duration: most regular sleepers had up to 48% lower death（Windred et al, Sleep 2024 / https://doi.org/10.1093/sleep/zsad253）
+・People with the brightest nights had 53% higher type 2 diabetes risk（Windred et al, Lancet Reg Health Eur 2024 / https://doi.org/10.1016/j.lanepe.2024.100943）
+・People who bathe almost daily had 28% lower cardiovascular-disease risk（Ukai et al, Heart 2020 / https://doi.org/10.1136/heartjnl-2019-315752）
+・Men who sauna 4–7×/week had 63% lower sudden-cardiac-death risk（Laukkanen et al, JAMA Intern Med 2015 / https://doi.org/10.1001/jamainternmed.2014.8187）
+・A 3-day forest trip raised cancer-killing NK-cell activity by ~50%（Li et al, Int J Immunopathol Pharmacol 2007 / https://doi.org/10.1177/03946320070200S202）</itunes:summary>
+      <itunes:duration>329</itunes:duration>
+      <enclosure url="https://hiroki-tech.github.io/igaku-podcast/en/09-sleep.mp3" type="audio/mpeg" length="3798343"/>
+      <guid isPermaLink="false">en-sleep</guid>
+    </item>
+    <item>
+      <title>#10 Brain &amp; mind</title>
+      <description>・Frown-line Botox eased depression symptoms by 47%（Wollmer et al, J Psychiatr Res 2012 / https://doi.org/10.1016/j.jpsychires.2012.01.027）
+・Bilingual people developed dementia 4.5 years later than monolingual（Alladi et al, Neurology 2013 / https://doi.org/10.1212/01.wnl.0000436620.33155.a4）
+・People who play an instrument had 64% less dementia / MCI (twin study)（Walsh et al, Aging Ment Health 2019 / https://doi.org/10.1080/13607863.2019.1699019）
+・Patients with a tree view recovered better after surgery（Ulrich, Science 1984 / https://doi.org/10.1126/science.6143402）
+・Do countries that eat more chocolate win more Nobel prizes?（Messerli, N Engl J Med 2012 / https://doi.org/10.1056/NEJMon1211064）</description>
+      <itunes:summary>・Frown-line Botox eased depression symptoms by 47%（Wollmer et al, J Psychiatr Res 2012 / https://doi.org/10.1016/j.jpsychires.2012.01.027）
+・Bilingual people developed dementia 4.5 years later than monolingual（Alladi et al, Neurology 2013 / https://doi.org/10.1212/01.wnl.0000436620.33155.a4）
+・People who play an instrument had 64% less dementia / MCI (twin study)（Walsh et al, Aging Ment Health 2019 / https://doi.org/10.1080/13607863.2019.1699019）
+・Patients with a tree view recovered better after surgery（Ulrich, Science 1984 / https://doi.org/10.1126/science.6143402）
+・Do countries that eat more chocolate win more Nobel prizes?（Messerli, N Engl J Med 2012 / https://doi.org/10.1056/NEJMon1211064）</itunes:summary>
+      <itunes:duration>278</itunes:duration>
+      <enclosure url="https://hiroki-tech.github.io/igaku-podcast/en/10-brain.mp3" type="audio/mpeg" length="3195135"/>
+      <guid isPermaLink="false">en-brain</guid>
+    </item>
+    <item>
+      <title>#11 Hard-to-believe medicine</title>
+      <description>・Jumping with no parachute caused 0% injuries — but here's the catch（Yeh et al, BMJ 2018 / https://doi.org/10.1136/bmj.k5094）
+・People who brush 3+ times a day had 12% lower heart-failure risk（Chang et al, Eur J Prev Cardiol 2019 / https://doi.org/10.1177/2047487319886018）
+・Fecal transplant cured 81% of recurrent C.diff after one infusion (31% on vancomycin)（van Nood et al, NEJM 2013 / https://doi.org/10.1056/NEJMoa1205037）
+・Pain over speed bumps caught appendicitis with 97% sensitivity（Ashdown et al, BMJ 2012 / https://doi.org/10.1136/bmj.e8012）
+・Working 55+ hours a week was tied to 33% higher stroke risk（Kivimäki et al, Lancet 2015 / https://doi.org/10.1016/S0140-6736(15)60295-1）</description>
+      <itunes:summary>・Jumping with no parachute caused 0% injuries — but here's the catch（Yeh et al, BMJ 2018 / https://doi.org/10.1136/bmj.k5094）
+・People who brush 3+ times a day had 12% lower heart-failure risk（Chang et al, Eur J Prev Cardiol 2019 / https://doi.org/10.1177/2047487319886018）
+・Fecal transplant cured 81% of recurrent C.diff after one infusion (31% on vancomycin)（van Nood et al, NEJM 2013 / https://doi.org/10.1056/NEJMoa1205037）
+・Pain over speed bumps caught appendicitis with 97% sensitivity（Ashdown et al, BMJ 2012 / https://doi.org/10.1136/bmj.e8012）
+・Working 55+ hours a week was tied to 33% higher stroke risk（Kivimäki et al, Lancet 2015 / https://doi.org/10.1016/S0140-6736(15)60295-1）</itunes:summary>
+      <itunes:duration>299</itunes:duration>
+      <enclosure url="https://hiroki-tech.github.io/igaku-podcast/en/11-wow.mp3" type="audio/mpeg" length="3501507"/>
+      <guid isPermaLink="false">en-wow</guid>
+    </item>
+  </channel>
+</rss>

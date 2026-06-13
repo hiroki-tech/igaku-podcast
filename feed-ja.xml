@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>医学トリビア研究所</title>
+    <description>気になる医学論文を、数分でやさしくまとめる医学トリビアのポッドキャスト。</description>
+    <language>ja</language>
+    <itunes:author>医学トリビア研究所</itunes:author>
+    <itunes:image href="https://hiroki-tech.github.io/igaku-podcast/cover-ja.png"/>
+    <itunes:category text="Science"/>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>#01 運動とからだ</title>
+      <description>・床から手をつかず立つテストが1点上がるごとに、死亡リスクが21%低下（Brito et al, Eur J Prev Cardiol 2012 / https://doi.org/10.1177/2047487312471759）
+・自転車通勤の人は、総死亡リスクが41%低かった（Celis-Morales et al, BMJ 2017 / https://doi.org/10.1136/bmj.j1456）
+・握力が5kg弱いごとに、総死亡リスクが最大20%高かった（Celis-Morales et al, BMJ 2018 / https://doi.org/10.1136/bmj.k1651）
+・週末だけ運動でも、総死亡リスクは30%低かった（O'Donovan et al, JAMA Intern Med 2017 / https://doi.org/10.1001/jamainternmed.2016.8014）
+・1日4.5分の全力運動で、総がんリスクが20%低かった（Stamatakis et al, JAMA Oncol 2023 / https://doi.org/10.1001/jamaoncol.2023.1830）
+・マラソン後に増える腸内細菌、マウスに与えると走行時間が13%のびた（Scheiman et al, Nat Med 2019 / https://doi.org/10.1038/s41591-019-0485-4）</description>
+      <itunes:summary>・床から手をつかず立つテストが1点上がるごとに、死亡リスクが21%低下（Brito et al, Eur J Prev Cardiol 2012 / https://doi.org/10.1177/2047487312471759）
+・自転車通勤の人は、総死亡リスクが41%低かった（Celis-Morales et al, BMJ 2017 / https://doi.org/10.1136/bmj.j1456）
+・握力が5kg弱いごとに、総死亡リスクが最大20%高かった（Celis-Morales et al, BMJ 2018 / https://doi.org/10.1136/bmj.k1651）
+・週末だけ運動でも、総死亡リスクは30%低かった（O'Donovan et al, JAMA Intern Med 2017 / https://doi.org/10.1001/jamainternmed.2016.8014）
+・1日4.5分の全力運動で、総がんリスクが20%低かった（Stamatakis et al, JAMA Oncol 2023 / https://doi.org/10.1001/jamaoncol.2023.1830）
+・マラソン後に増える腸内細菌、マウスに与えると走行時間が13%のびた（Scheiman et al, Nat Med 2019 / https://doi.org/10.1038/s41591-019-0485-4）</itunes:summary>
+      <itunes:duration>459</itunes:duration>
+      <enclosure url="https://hiroki-tech.github.io/igaku-podcast/ja/01-move.mp3" type="audio/mpeg" length="5256272"/>
+      <guid isPermaLink="false">ja-move</guid>
+    </item>
+    <item>
+      <title>#02 愛・結婚・つながりと健康</title>
+      <description>・犬を飼っている人は、死亡リスクが24%低かった（Kramer et al, Circ Cardiovasc Qual Outcomes 2019 / https://doi.org/10.1161/CIRCOUTCOMES.119.005554）
+・猫を飼った経験がある人は、心筋梗塞での死亡リスクが37%低かった（Qureshi et al, J Vasc Interv Neurol 2009）
+・社会的孤立は、死亡リスクを32%高めていた（Wang et al, Nature Human Behaviour 2023 / https://doi.org/10.1038/s41562-023-01617-6）
+・生涯独身の人は、認知症リスクが既婚者より42%高かった（Sommerlad et al, JNNP 2017 / https://doi.org/10.1136/jnnp-2017-316274）
+・既婚のがん患者は、がん死亡リスクが約20%低かった（Aizer et al, JCO 2013 / https://doi.org/10.1200/JCO.2013.49.6489）
+・既婚の高齢者は死亡リスクが12%低かった（25万人超のメタ解析）（Manzoli et al, Soc Sci Med 2006 / https://doi.org/10.1016/j.socscimed.2006.08.031）
+・ハグが多い人ほど風邪に強い：サポートの守る力の32%をハグが説明（Cohen et al, Psychol Sci 2014 / https://doi.org/10.1177/0956797614559284）
+・夫婦ゲンカが激しい人は、傷の治りが約4割遅かった（Kiecolt-Glaser et al, Arch Gen Psychiatry 2005 / https://doi.org/10.1001/archpsyc.62.12.1377）</description>
+      <itunes:summary>・犬を飼っている人は、死亡リスクが24%低かった（Kramer et al, Circ Cardiovasc Qual Outcomes 2019 / https://doi.org/10.1161/CIRCOUTCOMES.119.005554）
+・猫を飼った経験がある人は、心筋梗塞での死亡リスクが37%低かった（Qureshi et al, J Vasc Interv Neurol 2009）
+・社会的孤立は、死亡リスクを32%高めていた（Wang et al, Nature Human Behaviour 2023 / https://doi.org/10.1038/s41562-023-01617-6）
+・生涯独身の人は、認知症リスクが既婚者より42%高かった（Sommerlad et al, JNNP 2017 / https://doi.org/10.1136/jnnp-2017-316274）
+・既婚のがん患者は、がん死亡リスクが約20%低かった（Aizer et al, JCO 2013 / https://doi.org/10.1200/JCO.2013.49.6489）
+・既婚の高齢者は死亡リスクが12%低かった（25万人超のメタ解析）（Manzoli et al, Soc Sci Med 2006 / https://doi.org/10.1016/j.socscimed.2006.08.031）
+・ハグが多い人ほど風邪に強い：サポートの守る力の32%をハグが説明（Cohen et al, Psychol Sci 2014 / https://doi.org/10.1177/0956797614559284）
+・夫婦ゲンカが激しい人は、傷の治りが約4割遅かった（Kiecolt-Glaser et al, Arch Gen Psychiatry 2005 / https://doi.org/10.1001/archpsyc.62.12.1377）</itunes:summary>
+      <itunes:duration>570</itunes:duration>
+      <enclosure url="https://hiroki-tech.github.io/igaku-podcast/ja/02-connect.mp3" type="audio/mpeg" length="6525047"/>
+      <guid isPermaLink="false">ja-connect</guid>
+    </item>
+    <item>
+      <title>#03 性の医学</title>
+      <description>・心筋梗塞のあと、性生活が多い人ほど長生きだった（Brandis Kepler et al, Am J Med 2019 / https://doi.org/10.1016/j.amjmed.2019.06.019）
+・月21回以上射精する人は、前立腺がんリスクが22%低かった（Rider et al, Eur Urol 2016 / https://doi.org/10.1016/j.eururo.2016.03.027）
+・オーガズム頻度が高い男性は、総死亡リスクが約50%低かった（Davey Smith et al, BMJ 1997 / https://doi.org/10.1136/bmj.315.7123.1641）
+・性的に活動的な高齢者ほど認知テストの成績が良かった（6,833人）（Wright &amp; Jenks, Age Ageing 2016 / https://doi.org/10.1093/ageing/afv197）
+・歯周病のある男性は、EDを抱える割合が約2.85倍だった（Zhou et al, J Sex Med 2019 / https://doi.org/10.1016/j.jsxm.2018.11.007）
+・片頭痛の発作中に性行為を試した人の60%が「頭痛が改善」と回答（Hambach et al, Cephalalgia 2013 / https://doi.org/10.1177/0333102413476374）
+・オーラルの相手が10人超の人は、HPV咽頭がんリスクが4.3倍だった（Drake et al, Cancer 2021 / https://doi.org/10.1002/cncr.33346）</description>
+      <itunes:summary>・心筋梗塞のあと、性生活が多い人ほど長生きだった（Brandis Kepler et al, Am J Med 2019 / https://doi.org/10.1016/j.amjmed.2019.06.019）
+・月21回以上射精する人は、前立腺がんリスクが22%低かった（Rider et al, Eur Urol 2016 / https://doi.org/10.1016/j.eururo.2016.03.027）
+・オーガズム頻度が高い男性は、総死亡リスクが約50%低かった（Davey Smith et al, BMJ 1997 / https://doi.org/10.1136/bmj.315.7123.1641）
+・性的に活動的な高齢者ほど認知テストの成績が良かった（6,833人）（Wright &amp; Jenks, Age Ageing 2016 / https://doi.org/10.1093/ageing/afv197）
+・歯周病のある男性は、EDを抱える割合が約2.85倍だった（Zhou et al, J Sex Med 2019 / https://doi.org/10.1016/j.jsxm.2018.11.007）
+・片頭痛の発作中に性行為を試した人の60%が「頭痛が改善」と回答（Hambach et al, Cephalalgia 2013 / https://doi.org/10.1177/0333102413476374）
+・オーラルの相手が10人超の人は、HPV咽頭がんリスクが4.3倍だった（Drake et al, Cancer 2021 / https://doi.org/10.1002/cncr.33346）</itunes:summary>
+      <itunes:duration>528</itunes:duration>
+      <enclosure url="https://hiroki-tech.github.io/igaku-podcast/ja/03-sex.mp3" type="audio/mpeg" length="6137716"/>
+      <guid isPermaLink="false">ja-sex</guid>
+    </item>
+    <item>
+      <title>#04 おならの科学</title>
+      <description>・普通の人は1日に何回おならをする？健康な25人を数えた研究（Furne &amp; Levitt, Dig Dis Sci 1996 / https://doi.org/10.1007/BF02087912）
+・1日のおならは中央値705mLだった（健康な10人を24時間測定）（Tomlin et al, Gut 1991 / https://doi.org/10.1136/gut.32.6.665）
+・おならの臭いの主犯は硫化水素、活性炭で90%以上カットできた（健康な16人の研究）（Suarez et al, Gut 1998 / https://doi.org/10.1136/gut.43.1.100）
+・食物繊維を摂りすぎるとおならが増えた（健康な26人の研究）（Bonnema et al, J Am Diet Assoc 2010 / https://doi.org/10.1016/j.jada.2010.03.025）
+・腸内でメタンを多く出す人はBMIが高かった（肥満58人の研究）（Basseri et al, Gastroenterol Hepatol 2012）</description>
+      <itunes:summary>・普通の人は1日に何回おならをする？健康な25人を数えた研究（Furne &amp; Levitt, Dig Dis Sci 1996 / https://doi.org/10.1007/BF02087912）
+・1日のおならは中央値705mLだった（健康な10人を24時間測定）（Tomlin et al, Gut 1991 / https://doi.org/10.1136/gut.32.6.665）
+・おならの臭いの主犯は硫化水素、活性炭で90%以上カットできた（健康な16人の研究）（Suarez et al, Gut 1998 / https://doi.org/10.1136/gut.43.1.100）
+・食物繊維を摂りすぎるとおならが増えた（健康な26人の研究）（Bonnema et al, J Am Diet Assoc 2010 / https://doi.org/10.1016/j.jada.2010.03.025）
+・腸内でメタンを多く出す人はBMIが高かった（肥満58人の研究）（Basseri et al, Gastroenterol Hepatol 2012）</itunes:summary>
+      <itunes:duration>439</itunes:duration>
+      <enclosure url="https://hiroki-tech.github.io/igaku-podcast/ja/04-farts.mp3" type="audio/mpeg" length="5046094"/>
+      <guid isPermaLink="false">ja-farts</guid>
+    </item>
+    <item>
+      <title>#05 ゲップの科学</title>
+      <description>・対照候補の22.4%が「ゲップできない」ため除外された（R-CPD評価尺度の検証研究）（Lechien et al, Otolaryngol Head Neck Surg 2025 / https://doi.org/10.1002/ohn.70073）
+・ゲップができない病気(R-CPD)、のどへのボトックスで88%が完全に解消(小児25人)（Wright et al, Laryngoscope 2026 / https://doi.org/10.1002/lary.70509）
+・ゲップの多くは横隔膜が空気を吸い込む「上胃性ゲップ」だった（重症10人の研究）（Kessing et al, Neurogastroenterol Motil 2012 / https://doi.org/10.1111/nmo.12024）
+・ゲップの出方は文化で違う？日英の逆流症患者を比べた研究（Sawada et al, J Gastroenterol 2020 / https://doi.org/10.1007/s00535-020-01720-9）</description>
+      <itunes:summary>・対照候補の22.4%が「ゲップできない」ため除外された（R-CPD評価尺度の検証研究）（Lechien et al, Otolaryngol Head Neck Surg 2025 / https://doi.org/10.1002/ohn.70073）
+・ゲップができない病気(R-CPD)、のどへのボトックスで88%が完全に解消(小児25人)（Wright et al, Laryngoscope 2026 / https://doi.org/10.1002/lary.70509）
+・ゲップの多くは横隔膜が空気を吸い込む「上胃性ゲップ」だった（重症10人の研究）（Kessing et al, Neurogastroenterol Motil 2012 / https://doi.org/10.1111/nmo.12024）
+・ゲップの出方は文化で違う？日英の逆流症患者を比べた研究（Sawada et al, J Gastroenterol 2020 / https://doi.org/10.1007/s00535-020-01720-9）</itunes:summary>
+      <itunes:duration>372</itunes:duration>
+      <enclosure url="https://hiroki-tech.github.io/igaku-podcast/ja/05-burps.mp3" type="audio/mpeg" length="4272778"/>
+      <guid isPermaLink="false">ja-burps</guid>
+    </item>
+    <item>
+      <title>#06 ニオイと常在菌</title>
+      <description>・ワキの菌は男女で違った（健康な53人のマイクロバイオーム研究）（Callewaert et al, PLoS One 2013 / https://doi.org/10.1371/journal.pone.0070538）
+・口臭の正体は硫黄ガス、口の中の硫黄の約90%を占めた(1977年の古典レビュー)（Tonzetich, J Periodontol 1977 / https://doi.org/10.1902/jop.1977.48.1.13）
+・シャワー後に保湿すると皮膚から飛ぶ菌が大幅に減った（男女20人の研究）（Hall et al, J Hyg (Lond) 1986 / https://doi.org/10.1017/s0022172400065384）
+・爪が2mmより長い人は黄色ブドウ球菌が約2倍だった（医療従事者465人の研究）（Fagernes &amp; Lingaas, J Adv Nurs 2010 / https://doi.org/10.1111/j.1365-2648.2010.05462.x）
+・男性のヒゲは犬の毛より菌が多かった（男性18人・犬30匹の比較）（Gutzeit et al, Eur Radiol 2019 / https://doi.org/10.1007/s00330-018-5648-z）
+・ヒゲの外科医は菌をまく？実は犯人はヒゲではなくマスクだった（10対10の研究）（Parry et al, Orthopedics 2016 / https://doi.org/10.3928/01477447-20160301-01）
+・アスパラ尿の匂いを嗅げるのは約10人に1人？（307人の研究）（Lison et al, BMJ 1980 / https://doi.org/10.1136/bmj.281.6256.1676）</description>
+      <itunes:summary>・ワキの菌は男女で違った（健康な53人のマイクロバイオーム研究）（Callewaert et al, PLoS One 2013 / https://doi.org/10.1371/journal.pone.0070538）
+・口臭の正体は硫黄ガス、口の中の硫黄の約90%を占めた(1977年の古典レビュー)（Tonzetich, J Periodontol 1977 / https://doi.org/10.1902/jop.1977.48.1.13）
+・シャワー後に保湿すると皮膚から飛ぶ菌が大幅に減った（男女20人の研究）（Hall et al, J Hyg (Lond) 1986 / https://doi.org/10.1017/s0022172400065384）
+・爪が2mmより長い人は黄色ブドウ球菌が約2倍だった（医療従事者465人の研究）（Fagernes &amp; Lingaas, J Adv Nurs 2010 / https://doi.org/10.1111/j.1365-2648.2010.05462.x）
+・男性のヒゲは犬の毛より菌が多かった（男性18人・犬30匹の比較）（Gutzeit et al, Eur Radiol 2019 / https://doi.org/10.1007/s00330-018-5648-z）
+・ヒゲの外科医は菌をまく？実は犯人はヒゲではなくマスクだった（10対10の研究）（Parry et al, Orthopedics 2016 / https://doi.org/10.3928/01477447-20160301-01）
+・アスパラ尿の匂いを嗅げるのは約10人に1人？（307人の研究）（Lison et al, BMJ 1980 / https://doi.org/10.1136/bmj.281.6256.1676）</itunes:summary>
+      <itunes:duration>614</itunes:duration>
+      <enclosure url="https://hiroki-tech.github.io/igaku-podcast/ja/06-odor.mp3" type="audio/mpeg" length="7095737"/>
+      <guid isPermaLink="false">ja-odor</guid>
+    </item>
+    <item>
+      <title>#07 毛の医学</title>
+      <description>・薄毛と心臓病、「どこが薄いか」で結果が真逆だった（Yamada et al, BMJ Open 2013 / https://doi.org/10.1136/bmjopen-2012-002537）
+・鼻毛が多い人はぜんそくが少なかった（季節性鼻炎233人の研究）（Ozturk et al, Int Arch Allergy Immunol 2011 / https://doi.org/10.1159/000321912）
+・ヒゲのある皮膚はパンチの衝撃を吸収していた（羊の皮60検体の衝撃実験）（Beseris et al, Integr Org Biol 2020 / https://doi.org/10.1093/iob/obaa005）
+・まつ毛は目の幅の約1/3が最適で乾きとホコリを約50%減らす（哺乳類22種）（Amador et al, J R Soc Interface 2015 / https://doi.org/10.1098/rsif.2014.1294）
+・若白髪がある人は代謝リスクが高めだった（健康な若者1,929人の研究）（Paik et al, Acta Derm Venereol 2018 / https://doi.org/10.2340/00015555-2974）
+・陰毛を処理する人は淋菌・クラミジアが多かった（22研究・73,091人のメタ解析）（Eltobgy et al, BMC Womens Health 2024 / https://doi.org/10.1186/s12905-024-02951-1）
+・陰毛処理のケガで救急受診は推計11,704件（米国2002〜2010年）（Glass et al, Urology 2012 / https://doi.org/10.1016/j.urology.2012.08.025）</description>
+      <itunes:summary>・薄毛と心臓病、「どこが薄いか」で結果が真逆だった（Yamada et al, BMJ Open 2013 / https://doi.org/10.1136/bmjopen-2012-002537）
+・鼻毛が多い人はぜんそくが少なかった（季節性鼻炎233人の研究）（Ozturk et al, Int Arch Allergy Immunol 2011 / https://doi.org/10.1159/000321912）
+・ヒゲのある皮膚はパンチの衝撃を吸収していた（羊の皮60検体の衝撃実験）（Beseris et al, Integr Org Biol 2020 / https://doi.org/10.1093/iob/obaa005）
+・まつ毛は目の幅の約1/3が最適で乾きとホコリを約50%減らす（哺乳類22種）（Amador et al, J R Soc Interface 2015 / https://doi.org/10.1098/rsif.2014.1294）
+・若白髪がある人は代謝リスクが高めだった（健康な若者1,929人の研究）（Paik et al, Acta Derm Venereol 2018 / https://doi.org/10.2340/00015555-2974）
+・陰毛を処理する人は淋菌・クラミジアが多かった（22研究・73,091人のメタ解析）（Eltobgy et al, BMC Womens Health 2024 / https://doi.org/10.1186/s12905-024-02951-1）
+・陰毛処理のケガで救急受診は推計11,704件（米国2002〜2010年）（Glass et al, Urology 2012 / https://doi.org/10.1016/j.urology.2012.08.025）</itunes:summary>
+      <itunes:duration>598</itunes:duration>
+      <enclosure url="https://hiroki-tech.github.io/igaku-podcast/ja/07-hair.mp3" type="audio/mpeg" length="6911998"/>
+      <guid isPermaLink="false">ja-hair</guid>
+    </item>
+    <item>
+      <title>#08 食べ方・飲み方の科学</title>
+      <description>・牛乳を1日3杯以上飲む女性は、死亡リスクが約2倍だった（Michaëlsson et al, BMJ 2014 / https://doi.org/10.1136/bmj.g6015）
+・1日7g以上オリーブオイルを摂る人は、認知症関連死が28%低かった（Tessier et al, JAMA Netw Open 2024 / https://doi.org/10.1001/jamanetworkopen.2024.10021）
+・早食いの人は糖尿病の発症リスクが約26%高かった（日本の健診19.8万人）（Kudo et al, Sci Rep 2019 / https://doi.org/10.1038/s41598-019-44477-9）
+・血清ナトリウムが高め（&gt;142）の人は、慢性病リスクが39%高かった（Dmitrieva et al, EBioMedicine 2023 / https://doi.org/10.1016/j.ebiom.2022.104404）
+・健康にいちばんいい飲酒量は『ゼロ』だった（GBD 2016 Alcohol, Lancet 2018 / https://doi.org/10.1016/S0140-6736(18)31310-2）
+・辛い物好きは、死亡リスクが12%低かった（Ofori-Asenso et al, Angiology 2021 / https://doi.org/10.1177/0003319721995666）
+・コーヒーで死亡リスク14%減。ただし「ブラックに限る」（Zhou et al, J Nutr 2025 / https://doi.org/10.1016/j.tjnut.2025.05.004）</description>
+      <itunes:summary>・牛乳を1日3杯以上飲む女性は、死亡リスクが約2倍だった（Michaëlsson et al, BMJ 2014 / https://doi.org/10.1136/bmj.g6015）
+・1日7g以上オリーブオイルを摂る人は、認知症関連死が28%低かった（Tessier et al, JAMA Netw Open 2024 / https://doi.org/10.1001/jamanetworkopen.2024.10021）
+・早食いの人は糖尿病の発症リスクが約26%高かった（日本の健診19.8万人）（Kudo et al, Sci Rep 2019 / https://doi.org/10.1038/s41598-019-44477-9）
+・血清ナトリウムが高め（&gt;142）の人は、慢性病リスクが39%高かった（Dmitrieva et al, EBioMedicine 2023 / https://doi.org/10.1016/j.ebiom.2022.104404）
+・健康にいちばんいい飲酒量は『ゼロ』だった（GBD 2016 Alcohol, Lancet 2018 / https://doi.org/10.1016/S0140-6736(18)31310-2）
+・辛い物好きは、死亡リスクが12%低かった（Ofori-Asenso et al, Angiology 2021 / https://doi.org/10.1177/0003319721995666）
+・コーヒーで死亡リスク14%減。ただし「ブラックに限る」（Zhou et al, J Nutr 2025 / https://doi.org/10.1016/j.tjnut.2025.05.004）</itunes:summary>
+      <itunes:duration>521</itunes:duration>
+      <enclosure url="https://hiroki-tech.github.io/igaku-podcast/ja/08-diet.mp3" type="audio/mpeg" length="6015661"/>
+      <guid isPermaLink="false">ja-diet</guid>
+    </item>
+    <item>
+      <title>#09 睡眠・サウナ・自然</title>
+      <description>・理想の睡眠『5条件』で、心臓病リスクが35%減（Fan et al, Eur Heart J 2020 / https://doi.org/10.1093/eurheartj/ehz849）
+・睡眠は「長さ」より「規則正しさ」、最も規則的な層は死亡が最大48%低かった（Windred et al, Sleep 2024 / https://doi.org/10.1093/sleep/zsad253）
+・夜が最も明るい層は、2型糖尿病リスクが53%高かった（Windred et al, Lancet Reg Health Eur 2024 / https://doi.org/10.1016/j.lanepe.2024.100943）
+・ほぼ毎日入浴する人は、心血管病リスクが28%低かった（Ukai et al, Heart 2020 / https://doi.org/10.1136/heartjnl-2019-315752）
+・サウナ週4〜7回の人は、心臓突然死リスクが63%低かった（Laukkanen et al, JAMA Intern Med 2015 / https://doi.org/10.1001/jamainternmed.2014.8187）
+・3日間の森林浴で、がんを殺すNK細胞の活性が約50%上がった（Li et al, Int J Immunopathol Pharmacol 2007 / https://doi.org/10.1177/03946320070200S202）</description>
+      <itunes:summary>・理想の睡眠『5条件』で、心臓病リスクが35%減（Fan et al, Eur Heart J 2020 / https://doi.org/10.1093/eurheartj/ehz849）
+・睡眠は「長さ」より「規則正しさ」、最も規則的な層は死亡が最大48%低かった（Windred et al, Sleep 2024 / https://doi.org/10.1093/sleep/zsad253）
+・夜が最も明るい層は、2型糖尿病リスクが53%高かった（Windred et al, Lancet Reg Health Eur 2024 / https://doi.org/10.1016/j.lanepe.2024.100943）
+・ほぼ毎日入浴する人は、心血管病リスクが28%低かった（Ukai et al, Heart 2020 / https://doi.org/10.1136/heartjnl-2019-315752）
+・サウナ週4〜7回の人は、心臓突然死リスクが63%低かった（Laukkanen et al, JAMA Intern Med 2015 / https://doi.org/10.1001/jamainternmed.2014.8187）
+・3日間の森林浴で、がんを殺すNK細胞の活性が約50%上がった（Li et al, Int J Immunopathol Pharmacol 2007 / https://doi.org/10.1177/03946320070200S202）</itunes:summary>
+      <itunes:duration>454</itunes:duration>
+      <enclosure url="https://hiroki-tech.github.io/igaku-podcast/ja/09-sleep.mp3" type="audio/mpeg" length="5226207"/>
+      <guid isPermaLink="false">ja-sleep</guid>
+    </item>
+    <item>
+      <title>#10 脳と心の医学</title>
+      <description>・シワ取りのボトックスで、うつ症状が47%軽くなった（Wollmer et al, J Psychiatr Res 2012 / https://doi.org/10.1016/j.jpsychires.2012.01.027）
+・2か国語を話す人は、認知症の発症が平均4.5年遅かった（Alladi et al, Neurology 2013 / https://doi.org/10.1212/01.wnl.0000436620.33155.a4）
+・楽器を弾く人は認知症/MCIが64%少なかった（双子研究）（Walsh et al, Aging Ment Health 2019 / https://doi.org/10.1080/13607863.2019.1699019）
+・窓から木が見える患者は、手術後の回復が良かった（Ulrich, Science 1984 / https://doi.org/10.1126/science.6143402）
+・チョコをよく食べる国ほど、ノーベル賞が多い？（Messerli, N Engl J Med 2012 / https://doi.org/10.1056/NEJMon1211064）</description>
+      <itunes:summary>・シワ取りのボトックスで、うつ症状が47%軽くなった（Wollmer et al, J Psychiatr Res 2012 / https://doi.org/10.1016/j.jpsychires.2012.01.027）
+・2か国語を話す人は、認知症の発症が平均4.5年遅かった（Alladi et al, Neurology 2013 / https://doi.org/10.1212/01.wnl.0000436620.33155.a4）
+・楽器を弾く人は認知症/MCIが64%少なかった（双子研究）（Walsh et al, Aging Ment Health 2019 / https://doi.org/10.1080/13607863.2019.1699019）
+・窓から木が見える患者は、手術後の回復が良かった（Ulrich, Science 1984 / https://doi.org/10.1126/science.6143402）
+・チョコをよく食べる国ほど、ノーベル賞が多い？（Messerli, N Engl J Med 2012 / https://doi.org/10.1056/NEJMon1211064）</itunes:summary>
+      <itunes:duration>384</itunes:duration>
+      <enclosure url="https://hiroki-tech.github.io/igaku-podcast/ja/10-brain.mp3" type="audio/mpeg" length="4330677"/>
+      <guid isPermaLink="false">ja-brain</guid>
+    </item>
+    <item>
+      <title>#11 信じられない医学</title>
+      <description>・パラシュート無しで飛び降りても、死傷者は0%だった（Yeh et al, BMJ 2018 / https://doi.org/10.1136/bmj.k5094）
+・1日3回以上歯を磨く人は、心不全リスクが12%低かった（Chang et al, Eur J Prev Cardiol 2019 / https://doi.org/10.1177/2047487319886018）
+・便移植で再発性C.difficile腸炎が初回81%治癒（バンコは31%）（van Nood et al, NEJM 2013 / https://doi.org/10.1056/NEJMoa1205037）
+・車の段差で痛みが増すと、急性虫垂炎を感度97%で見抜けた（Ashdown et al, BMJ 2012 / https://doi.org/10.1136/bmj.e8012）
+・週55時間以上働く人は、脳卒中リスクが33%高かった（Kivimäki et al, Lancet 2015 / https://doi.org/10.1016/S0140-6736(15)60295-1）</description>
+      <itunes:summary>・パラシュート無しで飛び降りても、死傷者は0%だった（Yeh et al, BMJ 2018 / https://doi.org/10.1136/bmj.k5094）
+・1日3回以上歯を磨く人は、心不全リスクが12%低かった（Chang et al, Eur J Prev Cardiol 2019 / https://doi.org/10.1177/2047487319886018）
+・便移植で再発性C.difficile腸炎が初回81%治癒（バンコは31%）（van Nood et al, NEJM 2013 / https://doi.org/10.1056/NEJMoa1205037）
+・車の段差で痛みが増すと、急性虫垂炎を感度97%で見抜けた（Ashdown et al, BMJ 2012 / https://doi.org/10.1136/bmj.e8012）
+・週55時間以上働く人は、脳卒中リスクが33%高かった（Kivimäki et al, Lancet 2015 / https://doi.org/10.1016/S0140-6736(15)60295-1）</itunes:summary>
+      <itunes:duration>388</itunes:duration>
+      <enclosure url="https://hiroki-tech.github.io/igaku-podcast/ja/11-wow.mp3" type="audio/mpeg" length="4429825"/>
+      <guid isPermaLink="false">ja-wow</guid>
+    </item>
+  </channel>
+</rss>
