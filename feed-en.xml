@@ -5,6 +5,7 @@
     <description>Surprising medical studies, broken down in a few minutes.</description>
     <language>en</language>
     <itunes:author>Medical Trivia Lab</itunes:author>
+    <itunes:owner><itunes:name>Medical Trivia Lab</itunes:name><itunes:email>hiroki.sasayama926@gmail.com</itunes:email></itunes:owner>
     <itunes:image href="https://hiroki-tech.github.io/igaku-podcast/cover-en.png"/>
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>

@@ -5,6 +5,7 @@
     <description>気になる医学論文を、数分でやさしくまとめる医学トリビアのポッドキャスト。</description>
     <language>ja</language>
     <itunes:author>医学トリビア研究所</itunes:author>
+    <itunes:owner><itunes:name>医学トリビア研究所</itunes:name><itunes:email>hiroki.sasayama926@gmail.com</itunes:email></itunes:owner>
     <itunes:image href="https://hiroki-tech.github.io/igaku-podcast/cover-ja.png"/>
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
